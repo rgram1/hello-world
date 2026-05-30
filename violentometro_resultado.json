@@ -1,0 +1,266 @@
+{
+  "metadata": {
+    "nombre_poblacion": "Ciudad Ejemplo",
+    "fecha_evaluacion": "2026-05-30",
+    "poblacion_total": 500000,
+    "version_sistema": "1.0"
+  },
+  "resultado": {
+    "puntuacion_total": 71.19,
+    "nivel": "ALTA",
+    "nivel_descripcion": "Violencia Alta (61-80)"
+  },
+  "desglose": {
+    "puntuacion_cuantitativa": 66.79,
+    "puntuacion_cualitativa": 75.6,
+    "peso_cuantitativo": 1.0,
+    "peso_cualitativo": 1.0,
+    "detalle_cuantitativo": [
+      {
+        "nombre": "Tasa de Homicidios",
+        "valor": 25,
+        "puntuacion_normalizada": 88.67,
+        "peso": 0.2,
+        "puntuacion_ponderada": 17.73
+      },
+      {
+        "nombre": "Tasa de Lesiones por Agresión",
+        "valor": 120,
+        "puntuacion_normalizada": 56.1,
+        "peso": 0.15,
+        "puntuacion_ponderada": 8.41
+      },
+      {
+        "nombre": "Tasa de Robos con Violencia",
+        "valor": 200,
+        "puntuacion_normalizada": 49.5,
+        "peso": 0.15,
+        "puntuacion_ponderada": 7.42
+      },
+      {
+        "nombre": "Tasa de Violencia Doméstica",
+        "valor": 80,
+        "puntuacion_normalizada": 66,
+        "peso": 0.15,
+        "puntuacion_ponderada": 9.9
+      },
+      {
+        "nombre": "Tasa de Secuestros",
+        "valor": 8,
+        "puntuacion_normalizada": 57.75,
+        "peso": 0.1,
+        "puntuacion_ponderada": 5.78
+      },
+      {
+        "nombre": "Tasa de Violencia Sexual",
+        "valor": 35,
+        "puntuacion_normalizada": 59.4,
+        "peso": 0.1,
+        "puntuacion_ponderada": 5.94
+      },
+      {
+        "nombre": "Tasa de Feminicidios",
+        "valor": 4,
+        "puntuacion_normalizada": 77.33,
+        "peso": 0.15,
+        "puntuacion_ponderada": 11.6
+      }
+    ],
+    "detalle_cualitativo": [
+      {
+        "nombre": "Percepción de Inseguridad Ciudadana",
+        "valor": "4/5",
+        "puntuacion_normalizada": 80.0,
+        "peso": 0.15,
+        "puntuacion_ponderada": 12.0
+      },
+      {
+        "nombre": "Desconfianza en Instituciones de Seguridad",
+        "valor": "4/5",
+        "puntuacion_normalizada": 80.0,
+        "peso": 0.12,
+        "puntuacion_ponderada": 9.6
+      },
+      {
+        "nombre": "Baja Cohesión Social",
+        "valor": "3/5",
+        "puntuacion_normalizada": 60.0,
+        "peso": 0.1,
+        "puntuacion_ponderada": 6.0
+      },
+      {
+        "nombre": "Presencia de Grupos Delictivos Organizados",
+        "valor": "4/5",
+        "puntuacion_normalizada": 80.0,
+        "peso": 0.18,
+        "puntuacion_ponderada": 14.4
+      },
+      {
+        "nombre": "Barreras de Acceso a la Justicia",
+        "valor": "3/5",
+        "puntuacion_normalizada": 60.0,
+        "peso": 0.1,
+        "puntuacion_ponderada": 6.0
+      },
+      {
+        "nombre": "Normalización de la Violencia",
+        "valor": "3/5",
+        "puntuacion_normalizada": 60.0,
+        "peso": 0.12,
+        "puntuacion_ponderada": 7.2
+      },
+      {
+        "nombre": "Vulnerabilidad de Jóvenes a la Violencia",
+        "valor": "4/5",
+        "puntuacion_normalizada": 80.0,
+        "peso": 0.13,
+        "puntuacion_ponderada": 10.4
+      },
+      {
+        "nombre": "Percepción de Impunidad",
+        "valor": "5/5",
+        "puntuacion_normalizada": 100,
+        "peso": 0.1,
+        "puntuacion_ponderada": 10.0
+      }
+    ]
+  },
+  "indicadores_cuantitativos": [
+    {
+      "nombre": "Tasa de Homicidios",
+      "descripcion": "Número de homicidios intencionales por cada 100,000 habitantes",
+      "valor": 25,
+      "peso": 0.2,
+      "umbral_bajo": 5,
+      "umbral_medio": 15,
+      "umbral_alto": 30,
+      "unidad": "por 100k hab"
+    },
+    {
+      "nombre": "Tasa de Lesiones por Agresión",
+      "descripcion": "Lesiones físicas reportadas por agresión por cada 100,000 habitantes",
+      "valor": 120,
+      "peso": 0.15,
+      "umbral_bajo": 50,
+      "umbral_medio": 150,
+      "umbral_alto": 300,
+      "unidad": "por 100k hab"
+    },
+    {
+      "nombre": "Tasa de Robos con Violencia",
+      "descripcion": "Robos cometidos con uso o amenaza de fuerza por cada 100,000 habitantes",
+      "valor": 200,
+      "peso": 0.15,
+      "umbral_bajo": 100,
+      "umbral_medio": 300,
+      "umbral_alto": 500,
+      "unidad": "por 100k hab"
+    },
+    {
+      "nombre": "Tasa de Violencia Doméstica",
+      "descripcion": "Casos reportados de violencia intrafamiliar por cada 100,000 habitantes",
+      "valor": 80,
+      "peso": 0.15,
+      "umbral_bajo": 30,
+      "umbral_medio": 80,
+      "umbral_alto": 150,
+      "unidad": "por 100k hab"
+    },
+    {
+      "nombre": "Tasa de Secuestros",
+      "descripcion": "Casos de secuestro/extorsión por cada 100,000 habitantes",
+      "valor": 8,
+      "peso": 0.1,
+      "umbral_bajo": 2,
+      "umbral_medio": 10,
+      "umbral_alto": 25,
+      "unidad": "por 100k hab"
+    },
+    {
+      "nombre": "Tasa de Violencia Sexual",
+      "descripcion": "Delitos sexuales reportados por cada 100,000 habitantes",
+      "valor": 35,
+      "peso": 0.1,
+      "umbral_bajo": 15,
+      "umbral_medio": 40,
+      "umbral_alto": 80,
+      "unidad": "por 100k hab"
+    },
+    {
+      "nombre": "Tasa de Feminicidios",
+      "descripcion": "Homicidios de mujeres por motivos de género por cada 100,000 mujeres",
+      "valor": 4,
+      "peso": 0.15,
+      "umbral_bajo": 1,
+      "umbral_medio": 3,
+      "umbral_alto": 6,
+      "unidad": "por 100k mujeres"
+    }
+  ],
+  "indicadores_cualitativos": [
+    {
+      "nombre": "Percepción de Inseguridad Ciudadana",
+      "descripcion": "Porcentaje de población que se siente insegura en su barrio (escala 1-5)",
+      "valor": 4,
+      "peso": 0.15,
+      "escala_maxima": 5,
+      "direccion": "negativa"
+    },
+    {
+      "nombre": "Desconfianza en Instituciones de Seguridad",
+      "descripcion": "Nivel de desconfianza hacia policía y sistema judicial (escala 1-5)",
+      "valor": 4,
+      "peso": 0.12,
+      "escala_maxima": 5,
+      "direccion": "negativa"
+    },
+    {
+      "nombre": "Baja Cohesión Social",
+      "descripcion": "Nivel de fragmentación y falta de organización comunitaria (escala 1-5)",
+      "valor": 3,
+      "peso": 0.1,
+      "escala_maxima": 5,
+      "direccion": "negativa"
+    },
+    {
+      "nombre": "Presencia de Grupos Delictivos Organizados",
+      "descripcion": "Nivel percibido de actividad de grupos criminales (escala 1-5)",
+      "valor": 4,
+      "peso": 0.18,
+      "escala_maxima": 5,
+      "direccion": "negativa"
+    },
+    {
+      "nombre": "Barreras de Acceso a la Justicia",
+      "descripcion": "Dificultad percibida para acceder a sistemas de justicia (escala 1-5)",
+      "valor": 3,
+      "peso": 0.1,
+      "escala_maxima": 5,
+      "direccion": "negativa"
+    },
+    {
+      "nombre": "Normalización de la Violencia",
+      "descripcion": "Grado en que la violencia es aceptada como método de resolución (escala 1-5)",
+      "valor": 3,
+      "peso": 0.12,
+      "escala_maxima": 5,
+      "direccion": "negativa"
+    },
+    {
+      "nombre": "Vulnerabilidad de Jóvenes a la Violencia",
+      "descripcion": "Riesgo percibido de que jóvenes se involucren en violencia (escala 1-5)",
+      "valor": 4,
+      "peso": 0.13,
+      "escala_maxima": 5,
+      "direccion": "negativa"
+    },
+    {
+      "nombre": "Percepción de Impunidad",
+      "descripcion": "Creencia de que los delitos quedan sin castigo (escala 1-5)",
+      "valor": 5,
+      "peso": 0.1,
+      "escala_maxima": 5,
+      "direccion": "negativa"
+    }
+  ]
+}
